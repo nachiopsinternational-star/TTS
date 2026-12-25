@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FST Text-to-IPA Engine — Ultra-Fast Algorithmic Phonetics</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">F</span> FST Text-to-IPA Engine
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#benchmarks">Benchmarks</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Cart" id="cart-btn">
+          Cart <span class="badge" id="cart-count">0</span>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" id="nav-toggle">
+        Menu
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>Ultra-Fast Algorithmic Phonetics</h1>
+            <p class="lead">100% pure-algorithmic, zero-neural-network Finite-State Transducer (FST) Text-to-IPA frontend with offline Python compiler and zero-allocation C++20 runtime executor.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary">Try Demo</button>
+              <button class="btn btn-ghost">Learn More</button>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="hero-card" style="top: 20%; left: 10%;">
+              <h3>FST Engine</h3>
+              <p>Ultra-fast phonetic conversion.</p>
+            </div>
+            <div class="hero-card" style="top: 50%; right: 10%;">
+              <h3>Zero-Allocation</h3>
+              <p>Lock-free, thread-safe execution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Interactive Demo</span>
+          <h2>Try the FST Engine</h2>
+          <p class="lead">Convert text to IPA in real-time with our interactive demo.</p>
+        </div>
+        <div class="grid grid-2">
+          <div>
+            <label class="field">
+              <span>Input Text</span>
+              <textarea rows="5"></textarea>
+            </label>
+            <button class="btn btn-primary">Convert to IPA</button>
+          </div>
+          <div>
+            <label class="field">
+              <span>IPA Output</span>
+              <textarea rows="5" readonly></textarea>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-alt" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Engine Architecture</span>
+          <h2>How It Works</h2>
+          <p class="lead">Our FST engine is built with a focus on speed and accuracy.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="feature">
+            <div class="icon-badge">1</div>
+            <h3>Offline Compiler</h3>
+            <p>Python script to bootstrap rules and compile FST.</p>
+          </div>
+          <div class="feature">
+            <div class="icon-badge">2</div>
+            <h3>Zero-Allocation Runtime</h3>
+            <p>Modern C++20 engine for lock-free execution.</p>
+          </div>
+          <div class="feature">
+            <div class="icon-badge">3</div>
+            <h3>Bindings</h3>
+            <p>Thin TypeScript/WASM or Node N-API binding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="benchmarks">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Performance</span>
+          <h2>Benchmarks</h2>
+          <p class="lead">Our engine delivers blazing-fast performance.</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-value">5μs</div>
+            <div class="stat-label">Per Sentence</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value"><40KB</div>
+            <div class="stat-label">File Size</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">192+</div>
+            <div class="stat-label">Cores</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Testimonials</span>
+          <h2>What Our Users Say</h2>
+          <p class="lead">Hear from those who have experienced our FST engine.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="quote">
+            <p>"The FST engine has revolutionized our TTS system. The performance is outstanding."</p>
+            <div style="display: flex; align-items: center; margin-top: 24px;">
+              <img src="avatar1.jpg" alt="User Avatar" class="avatar">
+              <div>
+                <h4>John Doe</h4>
+                <p>CEO, TechCorp</p>
+              </div>
+            </div>
+          </div>
+          <div class="quote">
+            <p>"We were impressed by the zero-allocation design and the sub-microsecond latency."</p>
+            <div style="display: flex; align-items: center; margin-top: 24px;">
+              <img src="avatar2.jpg" alt="User Avatar" class="avatar">
+              <div>
+                <h4>Jane Smith</h4>
+                <p>CTO, Innovatech</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p class="lead">Find answers to common questions about our FST engine.</p>
+        </div>
+        <div class="grid grid-2">
+          <div>
+            <h3>What is an FST?</h3>
+            <p>A Finite-State Transducer is a mathematical model of computation used for converting text to IPA.</p>
+          </div>
+          <div>
+            <h3>How fast is the engine?</h3>
+            <p>Our engine processes text in under 5 microseconds per sentence.</p>
+          </div>
+          <div>
+            <h3>Is the engine thread-safe?</h3>
+            <p>Yes, the engine is designed to be lock-free and thread-safe.</p>
+          </div>
+          <div>
+            <h3>Can I use the engine in my project?</h3>
+            <p>Yes, our engine is open-source and available for integration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container">
+        <h2>Ready to Experience the Power of Our FST Engine?</h2>
+        <button class="btn btn-primary">Try Demo</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>FST Text-to-IPA Engine</h3>
+          <p>Ultra-fast algorithmic phonetics for TTS and singing engines.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#demo">Demo</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#benchmarks">Benchmarks</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: info@fstengine.com</p>
+          <p>Phone: (123) 456-7890</p>
+          <p>Address: 123 Tech Street, San Francisco, CA</p>
+        </div>
+        <div>
+          <h3>Newsletter</h3>
+          <p>Subscribe to our newsletter for updates.</p>
+          <form>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" required>
+            </label>
+            <button class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FST Text-to-IPA Engine. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="app.js"></script>
+</body>
+</html>
